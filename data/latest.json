@@ -1,40 +1,40 @@
 {
-  "latest_date": "2026-12-21",
+  "latest_date": "2026-12-22",
   "latest_status": "PRELIMINARY",
-  "generated_utc": "2026-12-23 17:14 UTC",
+  "generated_utc": "2026-12-24 17:15 UTC",
   "baseline": "1850-1900 (C3S daily offset applied to ERA5 1991-2020 anomalies)",
   "units": "degC",
-  "latest_daily": 1.737,
+  "latest_daily": 1.745,
   "means": {
     "30d": {
-      "value": 1.952,
-      "start": "2026-11-22",
-      "end": "2026-12-21",
-      "change_vs_1y_earlier": 0.493
+      "value": 1.935,
+      "start": "2026-11-23",
+      "end": "2026-12-22",
+      "change_vs_1y_earlier": 0.491
     },
     "90d": {
-      "value": 1.863,
-      "start": "2026-09-23",
-      "end": "2026-12-21",
-      "change_vs_1y_earlier": 0.357
+      "value": 1.865,
+      "start": "2026-09-24",
+      "end": "2026-12-22",
+      "change_vs_1y_earlier": 0.36
     },
     "180d": {
-      "value": 1.714,
-      "start": "2026-06-25",
-      "end": "2026-12-21",
-      "change_vs_1y_earlier": 0.303
+      "value": 1.716,
+      "start": "2026-06-26",
+      "end": "2026-12-22",
+      "change_vs_1y_earlier": 0.305
     },
     "365d": {
-      "value": 1.58,
-      "start": "2025-12-22",
-      "end": "2026-12-21",
-      "change_vs_1y_earlier": 0.099
+      "value": 1.581,
+      "start": "2025-12-23",
+      "end": "2026-12-22",
+      "change_vs_1y_earlier": 0.101
     },
     "ytd": {
       "value": 1.583,
       "start": "2026-01-01",
-      "end": "2026-12-21",
-      "change_vs_1y_earlier": 0.111
+      "end": "2026-12-22",
+      "change_vs_1y_earlier": 0.112
     }
   },
   "last_complete_year": {
@@ -51,33 +51,33 @@
       "value_now": 1.447,
       "per_decade": 0.266,
       "reaches_1_5": {
-        "date": "2028-12-19",
+        "date": "2028-12-18",
         "passed": false
       }
     },
     "exponential": {
-      "value_now": 1.541,
+      "value_now": 1.542,
       "per_decade_now": 0.503,
       "reaches_1_5": {
-        "date": "2026-01-04",
+        "date": "2026-01-03",
         "passed": true
       }
     }
   },
-  "days_above_1_5_this_year": 219,
+  "days_above_1_5_this_year": 220,
   "days_above_2_by_year": {
     "2023": 2,
     "2024": 3,
     "2026": 18
   },
   "multi_year_means": {
-    "1": 1.58,
+    "1": 1.581,
     "2": 1.53,
     "3": 1.554,
     "4": 1.532,
-    "5": 1.461,
+    "5": 1.462,
     "6": 1.41,
-    "7": 1.397,
+    "7": 1.398,
     "8": 1.382,
     "9": 1.356,
     "10": 1.343,
@@ -94,10 +94,10 @@
   },
   "projection": {
     "year": 2026,
-    "annual_median": 1.593,
+    "annual_median": 1.592,
     "annual_90pct": [
-      1.586,
-      1.602
+      1.585,
+      1.6
     ],
     "days_above_1_5_median": 229.0,
     "days_above_1_5_90pct": [
@@ -105,8 +105,8 @@
       229.0
     ],
     "rank_share": {
-      "1": 0.095,
-      "2": 0.905
+      "1": 0.052,
+      "2": 0.948
     },
     "chance_above_1_5": 1.0,
     "model": "enso",
